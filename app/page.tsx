@@ -13,12 +13,12 @@ import {
 import Header from "@/components/header";
 import Countdown from "@/components/countdown";
 import About from "@/components/about";
-import PrizePool from "@/components/prizePool";
+import PrizePool from "@/components/prizepool";
 import Rounds from "@/components/rounds";
 import Speakers from "@/components/speakers";
 import Testimonials from "@/components/testimonials";
 import Sponsors from "@/components/sponsors";
-import RegisterCTA from "@/components/registerCTA";
+import RegisterCTA from "@/components/registercta";
 import Footer from "@/components/footer";
 import ScrollBackground from "@/components/scrollbackground";
 
