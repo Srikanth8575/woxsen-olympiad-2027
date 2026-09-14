@@ -10,17 +10,17 @@ import {
   useMotionTemplate,
 } from "framer-motion";
 
-import Header from "@/components/Header";
-import Countdown from "@/components/Countdown";
-import About from "@/components/About";
-import PrizePool from "@/components/PrizePool";
-import Rounds from "@/components/Rounds";
-import Speakers from "@/components/Speakers";
-import Testimonials from "@/components/Testimonials";
-import Sponsors from "@/components/Sponsors";
-import RegisterCTA from "@/components/RegisterCTA";
-import Footer from "@/components/Footer";
-import ScrollBackground from "@/components/ScrollBackground";
+import Header from "@/components/header";
+import Countdown from "@/components/countdown";
+import About from "@/components/about";
+import PrizePool from "@/components/prizePool";
+import Rounds from "@/components/rounds";
+import Speakers from "@/components/speakers";
+import Testimonials from "@/components/testimonials";
+import Sponsors from "@/components/sponsors";
+import RegisterCTA from "@/components/registerCTA";
+import Footer from "@/components/footer";
+import ScrollBackground from "@/components/scrollbackground";
 
 export default function Home() {
   const heroRef = useRef<HTMLElement | null>(null);
